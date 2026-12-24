@@ -18,7 +18,11 @@ Fictional online electronics retailer; all records are synthetic.
 - orders: unknown customer C9999, inconsistent order status casing/whitespace.
 - order_items: unknown product P9999, negative quantity, discount above 100%.
 
+<<<<<<< HEAD
 ## Layers
+=======
+## layers
+>>>>>>> 40112f7d06a49b4f2ffc5ee722656a4b888a2031
 1. Landing: store files as received without business transformations.
 2. Bronze: ingest raw records into Delta tables; add _source_file, _ingested_at, _batch_id.
 3. Silver: trim whitespace, normalize status, parse dates, deduplicate customers, validate foreign keys and quarantine invalid quantity/discount rows.
