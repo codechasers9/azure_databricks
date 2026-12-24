@@ -1,0 +1,15 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_city
+O5001,C1001,2025-09-01,Delivered,UPI,Hyderabad
+O5002,C1002,2025-09-02,Delivered,Card,Bengaluru
+O5003,C1001,2025-09-04,Shipped,UPI,Hyderabad
+O5004,C1003,2025-09-05,Cancelled,Card,Chennai
+O5005,C1004,2025-09-07,Delivered,NetBanking,Warangal
+O5006,C1005,2025-09-08,Processing,UPI,Pune
+O5007,C1006,2025-09-10,Delivered,Card,Mumbai
+O5008,C1007,2025-09-11,Shipped,UPI,Kochi
+O5009,C1008,2025-09-12,Delivered,Card,Delhi
+O5010,C1004,2025-09-15,Delivered,UPI,Warangal
+O5011,C1002,2025-09-17,Returned,Card,Bengaluru
+O5012,C1003,2025-09-20,Delivered,UPI,Chennai
+O5013,C9999,2025-09-21,Delivered,UPI,Hyderabad
+O5014,C1002,2025-09-22,delivered ,Card,Bengaluru

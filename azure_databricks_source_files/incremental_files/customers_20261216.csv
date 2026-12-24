@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,city,state,signup_date,segment
+C1002,Rahul,Sharma,rahul.sharma@example.com,Mysuru,Karnataka,2025-02-03,Standard
+C1021,Neha,Reddy,neha.reddy@example.com,Hyderabad,Telangana,2026-12-15,Premium
+C1022,Aditya,Verma,aditya.verma@example.com,Delhi,Delhi,2026-12-16,Standard

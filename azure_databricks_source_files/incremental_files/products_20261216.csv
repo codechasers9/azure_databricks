@@ -1,0 +1,4 @@
+product_id,product_name,category,unit_price,supplier,active_flag
+P2002,Mechanical Keyboard,Accessories,2299,KeyWorks,Y
+P2021,Webcam,Accessories,2799,TechSource,Y
+P2022,Portable SSD,Storage,5499,ConnectPro,Y

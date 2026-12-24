@@ -1,0 +1,4 @@
+product_id,product_name,category,unit_price,supplier,active_flag
+P2001,Wireless Mouse,Accessories,749,TechSource,Y
+P2005,Laptop Stand,Ergonomics,1199,DeskEase,Y
+P2021,Webcam,Accessories,2999,TechSource,Y

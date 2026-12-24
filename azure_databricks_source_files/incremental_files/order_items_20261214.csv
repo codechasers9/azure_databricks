@@ -1,0 +1,5 @@
+order_item_id,order_id,product_id,quantity,unit_price,discount_pct
+OI9017,O5015,P2007,2,2999,5
+OI9018,O5016,P2008,1,1999,10
+OI9019,O5016,P2001,-2,799,0
+OI9020,O5015,P2002,1,2499,120

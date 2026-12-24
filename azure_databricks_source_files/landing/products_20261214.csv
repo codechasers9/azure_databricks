@@ -1,0 +1,4 @@
+product_id,product_name,category,unit_price,supplier,active_flag
+P2007,Web Camera,Accessories,2999,TechSource,Y
+P2008,Bluetooth Speaker,Audio,1999,SoundSphere,Y
+P2009,USB Cable,Accessories,-299,ConnectPro,Y

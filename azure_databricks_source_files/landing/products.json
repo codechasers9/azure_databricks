@@ -1,0 +1,50 @@
+[
+  {
+    "product_id":"P2001",
+    "product_name":"Wireless Mouse",
+    "category":"Accessories",
+    "unit_price":799,
+    "supplier":"TechSource",
+    "active_flag":"Y"
+  },
+  {
+    "product_id":"P2002",
+    "product_name":"Mechanical Keyboard",
+    "category":"Accessories",
+    "unit_price":2499,
+    "supplier":"KeyWorks",
+    "active_flag":"Y"
+  },
+  {
+    "product_id":"P2003",
+    "product_name":"USB-C Hub",
+    "category":"Accessories",
+    "unit_price":1899,
+    "supplier":"ConnectPro",
+    "active_flag":"Y"
+  },
+  {
+    "product_id":"P2004",
+    "product_name":"27-inch Monitor",
+    "category":"Displays",
+    "unit_price":15999,
+    "supplier":"ViewMax",
+    "active_flag":"Y"
+  },
+  {
+    "product_id":"P2005",
+    "product_name":"Laptop Stand",
+    "category":"Ergonomics",
+    "unit_price":1299,
+    "supplier":"DeskEase",
+    "active_flag":"Y"
+  },
+  {
+    "product_id":"P2006",
+    "product_name":"Noise-Cancelling Headphones",
+    "category":"Audio",
+    "unit_price":6999,
+    "supplier":"SoundSphere",
+    "active_flag":"Y"
+  }
+]

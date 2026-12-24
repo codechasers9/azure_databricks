@@ -1,0 +1,5 @@
+order_item_id,order_id,product_id,quantity,unit_price,discount_pct
+OI9021,O5021,P2021,1,2999,10
+OI9024,O5023,P2022,1,5499,0
+OI9025,O5024,P2002,2,2299,5
+OI9026,O5024,P2021,1,2799,0

@@ -1,0 +1,4 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_city
+O5015,C1010,2026-12-14,Delivered,UPI,Hyderabad
+O5016,C1011,2026-12-14,Processing,Card,Pune
+O5017,,2026-12-14,Delivered,UPI,Chennai
