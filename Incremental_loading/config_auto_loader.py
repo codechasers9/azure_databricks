@@ -12,6 +12,8 @@ bronze_checkpoint = f"{state_path}/customers_bronze_checkpoint"
 
 silver_checkpoint = f"{state_path}/customers_silver_checkpoint"
 
+silver_display_checkpoint = f"{state_path}/silver_display_checkpoint"
+
 bronze_customers_table = f"{catalog_name}.bronze.customers"
 
 silver_customers_table = f"{catalog_name}.silver.customers"
